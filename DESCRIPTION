@@ -1,7 +1,7 @@
 Package: umbra
 Type: Package
 Title: Emulate Date for Simulation Purposes
-Version: 0.0.906
+Version: 0.0.907
 Authors@R: c(person("Andri", "Signorell", email = "andri@signorell.net", role = c("aut", "cre")))
 Maintainer: Andri Signorell <andri@signorell.net>
 Description: For exercises or tests we often need some toy data.
@@ -17,4 +17,4 @@ URL: https://andrisignorell.github.io/umbra/,
 BugReports: https://github.com/AndriSignorell/umbra/issues
 Roxygen: list(markdown = TRUE)
 Encoding: UTF-8
-Config/roxygen2/version: 8.1.0
+Config/roxygen2/version: 8.1.1

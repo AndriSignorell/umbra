@@ -19,6 +19,7 @@ export(einkauf)
 export(fitness)
 export(gams)
 export(haushaltschaden)
+export(heizkosten)
 export(hotdog)
 export(kalorien)
 export(knochendichte)
@@ -28,6 +29,7 @@ export(kredit)
 export(kreisel)
 export(kunden)
 export(lohn)
+export(marathon)
 export(miete)
 export(operation)
 export(reisekunden)
@@ -48,12 +50,13 @@ export(twoSamp)
 export(vegi)
 export(verzoegerung)
 export(vocabular)
+export(weizen)
 importFrom(DescToolsX,
   cutQ,
   generation
 )
 importFrom(bedrock,
-  `label<-`,
+  "label<-",
   label,
   mGsub,
   nf,
